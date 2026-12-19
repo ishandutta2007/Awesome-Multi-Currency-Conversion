@@ -16,7 +16,7 @@
   </a>
   <!-- Center badges -->
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Currency-Conversion/stargazers">
-    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Currency-Conversion?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Currency-Conversion?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   </a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Currency-Conversion/network/members">
     <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-Currency-Conversion?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
@@ -67,9 +67,9 @@ The **global foreign exchange (FX) and currency conversion market** is estimated
 
 ## 📦 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| ⭐ Stars | 📦 Project | 📝 Description | 🔗 Link |
+| ⭐ GitHub_Stars | 📦 Project | 📝 Description | 🔗 Link |
 |:---:|:---|:---|:---|
 | <a href="https://github.com/dinerojs/dinero.js/stargazers"><img src="https://img.shields.io/github/stars/dinerojs/dinero.js?style=social&color=white" alt="dinero.js stars"/></a> | **Dinero.js** | Immutable TypeScript/JavaScript library for creating, calculating, converting, allocating, and formatting multi-currency monetary values safely. | [dinerojs/dinero.js](https://github.com/dinerojs/dinero.js) |
 | <a href="https://github.com/moneyphp/money/stargazers"><img src="https://img.shields.io/github/stars/moneyphp/money?style=social&color=white" alt="moneyphp/money stars"/></a> | **MoneyPHP** | Official PHP implementation of Martin Fowler's Money pattern providing safe multi-currency arithmetic, allocation, and exchange rate conversion. | [moneyphp/money](https://github.com/moneyphp/money) |
@@ -89,7 +89,7 @@ The **global foreign exchange (FX) and currency conversion market** is estimated
 
 ### 🔧 Additional Strong Open-Source Options
 
-| ⭐ Stars | 📦 Project | 📝 Description |
+| ⭐ GitHub_Stars | 📦 Project | 📝 Description |
 |:---:|:---|:---|
 | <a href="https://github.com/crystal-money/money/stargazers"><img src="https://img.shields.io/github/stars/crystal-money/money?style=social&color=white" alt="crystal-money stars"/></a> | **[crystal-money/money](https://github.com/crystal-money/money)** | BigDecimal-backed Crystal monetary values and extensible exchange rate providers. |
 | <a href="https://github.com/cknow/laravel-money/stargazers"><img src="https://img.shields.io/github/stars/cknow/laravel-money?style=social&color=white" alt="laravel-money stars"/></a> | **[cknow/laravel-money](https://github.com/cknow/laravel-money)** | Laravel currency formatting, parsing, and conversion with MoneyPHP integration. |
